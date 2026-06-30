@@ -1,0 +1,141 @@
+/* 전역 기본 스타일 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", "Apple SD Gothic Neo", sans-serif;
+  background-color: #1e1e2e;
+  color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* 게임 전체 컨테이너 */
+.game {
+  text-align: center;
+}
+
+.game__title {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  letter-spacing: 0.1em;
+}
+
+.game__layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* 게임 보드 */
+.board {
+  border: 2px solid #45475a;
+  border-radius: 4px;
+  background-color: #11111b;
+}
+
+/* 10열 x 20행 격자. 칸 수는 script.js의 COLUMNS/ROWS와 일치해야 한다. */
+.board__grid {
+  display: grid;
+  grid-template-columns: repeat(10, 20px);
+  grid-template-rows: repeat(20, 20px);
+  gap: 1px;
+  background-color: #313244;
+  padding: 1px;
+}
+
+/* 빈 칸 */
+.cell {
+  width: 20px;
+  height: 20px;
+  background-color: #11111b;
+}
+
+/* 블록이 채워진 칸 */
+.cell--filled {
+  border-radius: 2px;
+}
+
+/* 블록별 색상 */
+.cell--I { background-color: #89dceb; }
+.cell--O { background-color: #f9e2af; }
+.cell--T { background-color: #cba6f7; }
+.cell--S { background-color: #a6e3a1; }
+.cell--Z { background-color: #f38ba8; }
+.cell--J { background-color: #89b4fa; }
+.cell--L { background-color: #fab387; }
+
+/* 사이드 패널 */
+.panel {
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  text-align: left;
+}
+
+.panel__heading {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: #a6adc8;
+}
+
+.panel__score-value {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.panel__status {
+  margin-top: 8px;
+  min-height: 1.2em;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #f38ba8;
+}
+
+/* 버튼 영역 */
+.panel__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.button {
+  padding: 10px 16px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #89b4fa;
+  color: #1e1e2e;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.button:hover {
+  background-color: #74a0e8;
+}
+
+.button--secondary {
+  background-color: #585b70;
+  color: #f5f5f5;
+}
+
+.button--secondary:hover {
+  background-color: #6c6f85;
+}
+
+/* 조작법 목록 */
+.panel__help-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #cdd6f4;
+}

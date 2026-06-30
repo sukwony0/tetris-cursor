@@ -1,0 +1,10 @@
+# 에디터/툴링 설정 및 로그 (배포에 불필요)
+.cursor/
+
+# 운영체제 생성 파일
+.DS_Store
+Thumbs.db
+
+# 의존성/빌드 산출물 (현재 미사용, 향후 대비)
+node_modules/
+dist/

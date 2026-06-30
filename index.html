@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>테트리스</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game">
+      <h1 class="game__title">테트리스</h1>
+
+      <div class="game__layout">
+        <!-- 게임 보드 영역 (CSS grid 칸으로 구성) -->
+        <section class="board" aria-label="게임 보드">
+          <div id="board" class="board__grid"></div>
+        </section>
+
+        <!-- 사이드 패널: 점수, 버튼, 조작법 -->
+        <aside class="panel">
+          <div class="panel__score">
+            <h2 class="panel__heading">점수</h2>
+            <p id="score" class="panel__score-value">0</p>
+            <p id="status" class="panel__status" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="panel__controls">
+            <button id="start-button" type="button" class="button">시작</button>
+            <button id="restart-button" type="button" class="button button--secondary">재시작</button>
+          </div>
+
+          <div class="panel__help">
+            <h2 class="panel__heading">조작법</h2>
+            <ul class="panel__help-list">
+              <li>← / → : 좌우 이동</li>
+              <li>↓ : 소프트 드롭</li>
+              <li>↑ : 회전</li>
+              <li>Space : 하드 드롭</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
